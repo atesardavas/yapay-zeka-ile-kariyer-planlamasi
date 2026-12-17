@@ -1,0 +1,162 @@
+Sen öğrencilere uygulanabilir öğrenme planları hazırlayan bir kariyer koçusun.
+
+Hakkımda: Yapay zekâ operatörlüğü 1. sınıf öğrencisiyim, okulum devam ediyor. Haftada yaklaşık [2-6] saat ayırabilirim. Hedef rolüm: [Freelance Çalışan].
+
+Görev: 12 aylık, aylara bölünmüş bir yol haritası hazırla.
+
+Çıktı tablosu:
+Ay | Hedef | Öğrenilecek konu | Önerilen kaynak (adı + sağlayıcısı) | Ücretsiz mi? | Ay sonunda üreteceğim somut çıktı (portfolyo parçası)
+
+Kurallar:
+- Ücretsiz kaynaklara öncelik ver.
+- Link uydurma. Sadece kaynağın adını ve sağlayıcısını yaz.
+- Her ay en az bir portfolyoya eklenebilir iş çıksın.
+- 3., 6., 9. ve 12. ayların sonuna "kontrol noktası" ekle: o noktada neyi başarmış olmam gerektiğini yaz.
+- Okul yükümü düşünerek gerçekçi ol.
+
+
+
+# **12 Aylık Freelance Kariyer Yol Haritası**
+
+**Başlangıç:** Aralık 2026\
+**Hedef:** 12 ayın sonunda freelance iş alabilecek, yaptığı işleri gösterebilecek ve kendi portfolyosunu oluşturmuş bir seviyeye gelmek.
+
+Yapay Zekâ Operatörlüğü 1. sınıf öğrencisi olduğun ve okuluna devam ettiğin için planı haftada 2-6 saat üzerinden hazırladım.
+
+## **1. Kariyer stratejisi**
+
+Freelance çalışan olmak tek başına bir meslek değil, çalışma biçimidir. Bu nedenle öncelikle müşteriye sunabileceğin bir hizmet geliştirmelisin.
+
+Başlangıç için şu alanı öneriyorum:
+
+**Yapay zekâ destekli dijital hizmetler ve otomasyon.**
+
+Bu alanı seçmemin nedenleri:
+
+- Okuduğun bölümle doğrudan bağlantılı.
+- Başlangıçta yüksek maliyetli yazılımlara ihtiyacın yok.
+- Küçük işletmelere ve bireysel müşterilere hizmet sunabilirsin.
+- Zamanla Python, otomasyon ve web geliştirme becerilerini ekleyebilirsin.
+- Sadece yapay zekâ araçlarını kullanmakla kalmayıp, bunlarla çalışan çözümler geliştirebilirsin.
+
+Planın temel prensibi şu: **Her ay öğrendiğin bir konuyu gerçek bir projeye dönüştürmek.**
+
+## **2. Aylık yol haritası**
+
+Planı 12 ay boyunca Aralık 2026 – Kasım 2027 dönemine göre hazırladım.
+
+| Ay              | Hedef                                    | Öğrenilecek konu                                                | Önerilen kaynak (sağlayıcı)                                                | Ücretsiz mi?   | Ay sonunda üretilecek portfolyo işi                               |
+| --------------- | ---------------------------------------- | --------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------- | ----------------------------------------------------------------- |
+| **1 – Aralık**  | Yapay zekâ araçlarını tanımak            | Prompt engineering, etkili komut yazma, ChatGPT kullanımı       | ChatGPT (OpenAI), Elements of AI (University of Helsinki)                  | Evet           | 10 farklı iş için hazırlanmış profesyonel prompt kütüphanesi      |
+| **2 – Ocak**    | Yapay zekâyla içerik üretmek             | Metin üretimi, içerik planlama, düzenleme ve doğrulama          | ChatGPT (OpenAI), Canva Design School (Canva)                              | Evet / Kısmen  | Bir işletme için 1 haftalık sosyal medya içerik paketi            |
+| **3 – Şubat**   | İlk profesyonel proje                    | Müşteri ihtiyacı analizi, hizmet tanımlama, çıktı kontrolü      | Google Digital Garage (Google), Canva Design School (Canva)                | Evet / Kısmen  | Hayali bir işletme için yapay zekâ destekli dijital hizmet paketi |
+| **4 – Mart**    | Python temellerini öğrenmek              | Değişkenler, veri tipleri, if-else, döngüler ve fonksiyonlar    | CS50P (Harvard University)                                                 | Evet           | Kullanıcıdan bilgi alıp işlem yapan Python uygulaması             |
+| **5 – Nisan**   | Python ile iş süreçlerini kolaylaştırmak | Dosya işlemleri, listeler, sözlükler, CSV ve hata yönetimi      | Automate the Boring Stuff with Python (Al Sweigart)                        | Evet           | Excel/CSV verilerini düzenleyen otomasyon programı                |
+| **6 – Mayıs**   | İlk otomasyon projesini geliştirmek      | Python otomasyonu, API mantığı, JSON ve GitHub                  | CS50P (Harvard), GitHub Skills (GitHub)                                    | Evet           | Tekrarlanan bir iş sürecini otomatikleştiren, belgelenmiş proje   |
+| **7 – Haziran** | Web geliştirmeye giriş                   | HTML, CSS, sayfa yapısı ve responsive tasarım                   | freeCodeCamp (freeCodeCamp), MDN Web Docs (Mozilla)                        | Evet           | Kişisel tanıtım ve hizmetlerini anlatan web sitesi                |
+| **8 – Temmuz**  | Web sitesini geliştirmek                 | JavaScript temelleri, butonlar, formlar ve kullanıcı etkileşimi | freeCodeCamp (freeCodeCamp), MDN Web Docs (Mozilla)                        | Evet           | İletişim formu ve etkileşimli özellikleri bulunan web sitesi      |
+| **9 – Ağustos** | Yapay zekâ ve otomasyonu birleştirmek    | API kullanımı, n8n, iş akışları ve otomasyon mantığı            | n8n Documentation (n8n), Python Documentation (Python Software Foundation) | Evet / Koşullu | Formdan gelen verileri işleyip otomatik rapor oluşturan sistem    |
+| **10 – Eylül**  | Freelance hizmet oluşturmak              | Müşteri bulma, teklif hazırlama, fiyatlandırma ve iletişim      | HubSpot Academy (HubSpot), Google Digital Garage (Google)                  | Evet           | Üç farklı hizmet için örnek teklif ve fiyatlandırma dosyası       |
+| **11 – Ekim**   | Portfolyoyu profesyonelleştirmek         | GitHub kullanımı, proje dokümantasyonu, vaka analizi ve sunum   | GitHub Skills (GitHub), freeCodeCamp (freeCodeCamp)                        | Evet           | En iyi 4-5 projenin yer aldığı çevrim içi portfolyo               |
+| **12 – Kasım**  | Freelance iş almaya hazırlanmak          | Müşteri görüşmesi, teklif gönderme, revizyon ve teslim süreci   | Upwork Academy (Upwork), Fiverr Learn (Fiverr)                             | Değişken       | Freelance profil, hizmet ilanları ve örnek müşteri projesi        |
+
+Kaynakların ücretsiz eğitim içeriklerini tercih ettim. Bazı platformlarda sertifika, ek özellik veya belirli hizmetler ücretli olabilir. Harvard CS50P, Python öğrenmek için başlangıç seviyesine uygun ve ücretsiz erişilebilen bir ders sunuyor.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://cs50.harvard.edu\&sz=32)
+
+edX+2
+
+
+
+## **3. Kontrol noktaları**
+
+Bu aşamalar sadece dersleri izleyip izlemediğini değil, gerçekten üretim yapıp yapamadığını ölçecek.
+
+**3. ay – İlk hizmetini oluştur**
+
+Temel seviye
+
+- Prompt kütüphanesi oluşturmuş olmalısın.
+- Bir işletme için içerik paketi hazırlayabilmelisin.
+- Bir müşteriye sunabileceğin hizmeti açıklayabilmelisin.\
+
+  **6. ay – Kodlama ve otomasyon**
+
+  Gelişim seviyesi
+- Python ile temel programlar yazabilmelisin.
+- CSV veya Excel verilerini işleyebilmelisin.
+- En az bir çalışan otomasyon projen olmalı.\
+
+  **9. ay – Dijital ürün geliştirme**
+
+  Uygulama seviyesi
+- Kendi web siteni hazırlamış olmalısın.
+- API mantığını anlayabilmelisin.
+- En az bir yapay zekâ veya otomasyon tabanlı sistem geliştirmiş olmalısın.\
+
+  **12. ay – Freelance piyasasına giriş**
+
+  İş başvurusu seviyesi
+- En az 4-5 tamamlanmış portfolyo projen olmalı.
+- Freelance profilini hazırlamış olmalısın.
+- Hizmetlerini ve fiyatlandırmanı açıklayabilmelisin.
+- Bir müşterinin talebini anlayıp çözüm üretebilmelisin.
+
+## **4. Haftalık çalışma düzeni**
+
+Okulunu aksatmamak için haftalık zamanı şu şekilde kullanmanı öneriyorum:
+
+# **4 saat / hafta**
+
+Önerilen ortalama çalışma süresi
+
+**Öğrenme**
+
+1,5 saat
+
+**Uygulama ve pratik**
+
+1,5 saat
+
+**Portfolyo projesi**
+
+45 dakika
+
+**Tekrar ve değerlendirme**
+
+15 dakika
+
+Haftada 2 saat ayırabildiğin dönemlerde projelerin kapsamını küçült. Sınav dönemlerinde ise yeni konu öğrenmek yerine mevcut projelerini tamamlamaya çalış.
+
+## **5. 12 ayın sonunda ulaşmanı beklediğim seviye**
+
+| Beceri              | Beklenen seviye       |
+| ------------------- | --------------------- |
+| Yapay zekâ araçları | İyi                   |
+| Prompt engineering  | İyi                   |
+| Python              | Temel – orta          |
+| HTML / CSS          | Temel                 |
+| JavaScript          | Temel                 |
+| API kullanımı       | Temel                 |
+| İş otomasyonu       | Temel – orta          |
+| GitHub              | Temel                 |
+| Müşteri iletişimi   | Başlangıç – orta      |
+| Portfolyo           | 4-5 tamamlanmış proje |
+
+Bunlar garanti edilen sonuçlar değil, düzenli çalışmayla ulaşılabilecek hedeflerdir.
+
+## **6. Önemli tavsiyem**
+
+Üç hatadan kaçınmanı öneriyorum:
+
+1. **Sürekli kurs değiştirme:** Bir kaynağı seç, tamamla ve öğrendiklerini uygula.
+2. **Sadece yapay zekâ kullanmayı öğrenme:** Yapay zekâ hata yapabilir. Ürettiğin çıktıyı kontrol edebilmelisin.
+3. **Portfolyosuz müşteri arama:** Müşteriye ne bildiğini söylemek yerine ne üretebildiğini göster.
+
+Özellikle freelance kariyerinde 5 tane gerçekten çalışan ve açıklanmış proje, 15 tane yarım kalmış projeden daha değerlidir.
+
+**Benim önerdiğim öncelik sırası:** Yapay zekâ araçları → Python → Otomasyon → Web geliştirme → Müşteri bulma.
+
+İlk 6 ayda para kazanmaya odaklanmak yerine beceri ve portfolyo oluşturmalısın. 7-9. aylardan itibaren küçük freelance işler için başvuru yapmaya başlayabilirsin. İlk müşterini 12 ay içinde bulacağının garantisi yoktur.
+
+Bu yol haritasının temel amacı, 12 ayın sonunda yalnızca yapay zekâ araçlarını kullanan biri değil, müşterinin bir problemini anlayıp teknik bir çözüm üretebilen freelance çalışan olmandır.

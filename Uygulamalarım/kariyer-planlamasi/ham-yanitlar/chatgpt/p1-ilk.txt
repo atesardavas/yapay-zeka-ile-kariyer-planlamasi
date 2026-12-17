@@ -1,0 +1,112 @@
+PROMPT 1 CHATGPT
+
+Yapay zeka alanında hangi işleri yapabilirim?
+
+
+
+
+Yapay zeka alanında çalışabileceğin işler oldukça fazla. Üstelik hepsi yazılım mühendisi olmanı veya ileri düzey matematik bilmeni gerektirmiyor.
+
+Sen Yapay Zeka Operatörlüğü 1. sınıf öğrencisi olduğun için önünde değerlendirebileceğin farklı kariyer yolları var.
+
+Aşağıda bunları çalışma alanlarına göre ayırdım.
+1. Yapay zeka alanında yapabileceğin meslekler
+A. Yazılım ve teknik alanlar
+1. Yapay Zeka Geliştiricisi (AI Developer)
+
+Yapay zeka destekli uygulamalar, sohbet botları ve otomasyon sistemleri geliştirir.
+Uzun vadeli kariyer
+Gerekenler: Python, API, makine öğrenmesi, yazılım geliştirme.
+2. Makine Öğrenmesi Uzmanı (Machine Learning Engineer)
+
+Bilgisayarların verilerden öğrenmesini sağlayan modeller geliştirir ve eğitir.
+
+Gerekenler: Python, matematik, istatistik, algoritmalar ve makine öğrenmesi.
+3. Veri Analisti (Data Analyst)
+
+Büyük veri kümelerini inceler, anlamlı sonuçlar çıkarır ve raporlar hazırlar.
+
+Gerekenler: Excel, SQL, Python, Power BI ve istatistik.
+4. AI Entegrasyon Uzmanı
+
+ChatGPT, Claude ve benzeri modelleri web sitelerine, uygulamalara ve şirket sistemlerine entegre eder.
+Başlangıç için değerlendirilebilir
+Gerekenler: Python veya JavaScript, API kullanımı, otomasyon ve temel yazılım bilgisi.
+B. İçerik, otomasyon ve uygulama alanları
+5. Yapay Zeka Otomasyon Uzmanı
+
+Şirketlerin tekrarlayan işlerini yapay zeka ve otomasyon araçlarıyla otomatikleştirir.
+
+Araçlar: n8n, Make, Zapier, API, ChatGPT.
+6. Prompt Engineer (Komut Mühendisi)
+
+Yapay zeka modellerinden daha doğru ve verimli sonuçlar almak için komutlar ve iş akışları tasarlar.
+
+Gerekenler: LLM bilgisi, test etme, analiz ve iyi problem çözme.
+7. Yapay Zeka İçerik ve Görsel Üretim Uzmanı
+
+Reklam görselleri, videolar, sosyal medya içerikleri ve tasarımlar üretir.
+
+Araçlar: Midjourney, ChatGPT, Runway, Canva, CapCut.
+8. AI Chatbot Geliştiricisi
+
+Firmalar için müşteri sorularını cevaplayan, bilgi veren ve belirli işlemleri gerçekleştiren sohbet botları oluşturur.
+
+Gerekenler: API, Python, chatbot platformları ve veri entegrasyonu.
+2. Hangi mesleklerde hangi beceriler gerekiyor?
+Meslek	Kodlama ihtiyacı	Matematik ihtiyacı
+AI Developer	Yüksek	Orta
+Machine Learning Engineer	Çok yüksek	Çok yüksek
+Veri Analisti	Orta	Orta
+AI Entegrasyon Uzmanı	Orta	Düşük
+AI Otomasyon Uzmanı	Düşük-Orta	Düşük
+Prompt Engineer	Düşük-Orta	Düşük
+AI İçerik Uzmanı	Düşük	Düşük
+Chatbot Geliştiricisi	Orta	Düşük-Orta
+Bunlar genel seviyelerdir. İşin kapsamına göre değişebilir.
+3. Ben olsam hangi alanlara yönelirdim?
+Senin bölümünü düşündüğümüzde üç alanı özellikle değerlendirirdim:
+1. tercihim
+AI Otomasyon ve Entegrasyon Uzmanlığı
+- Şirketlere otomasyon sistemleri kurabilirsin.
+- Yapay zeka API'lerini kullanabilirsin.
+- Freelance projeler geliştirebilirsin.
+- İleride kendi otomasyon hizmetini satabilirsin.
+2. AI Developer
+- Kendi yapay zeka uygulamalarını geliştirebilirsin.
+- Web ve mobil uygulamalara AI özellikleri ekleyebilirsin.
+- Teknik becerilerin geliştikçe daha geniş iş alanlarına yönelebilirsin.
+3. Veri Analistliği
+- Şirketlerin verilerini analiz edebilirsin.
+- Raporlama ve karar destek sistemleri oluşturabilirsin.
+- Yapay zeka araçlarından yararlanabilirsin.
+4. Sana uygun kariyer yolunu belirleyelim
+Burada önemli olan yalnızca hangi mesleğin daha çok kazandırdığı değil, hangi becerileri öğrenmeye istekli olduğun.
+
+Aşağıdaki sorulara vereceğin cevaplara göre sana uygun meslekleri daraltabiliriz.
+1. Kodlama öğrenmeye nasıl bakıyorsun?
+Kodlama öğrenmeye hazırım.
+Biraz kodlama öğrenebilirim ama çok zorlanmak istemiyorum.
+Kodlama gerektirmeyen işler istiyorum.
+2. Matematik seviyen ve yaklaşımın nasıl?
+Matematiğim iyi, ileri seviye öğrenebilirim.
+Temel matematikle ilerlemek istiyorum.
+Matematik ağırlıklı işlerden uzak durmak istiyorum.
+3. Nasıl çalışmak istersin?
+Evden / uzaktan çalışmak.
+Bir şirkette ofisten çalışmak.
+Freelance, kendi müşterilerimle çalışmak.
+Benim için fark etmez.
+4. Öncelikli hedefin nedir?
+Yüksek gelir elde etmek.
+Mümkün olduğunca kısa sürede meslek edinmek.
+Uzun vadeli, sağlam bir kariyer oluşturmak.
+İleride kendi işimi kurmak.
+5. En çok hangi alan ilgini çekiyor?
+Otomasyon ve yapay zekaya iş yaptırmak.
+Yazılım ve uygulama geliştirmek.
+Veri analizi ve raporlama.
+Görsel, video ve içerik üretmek.
+Henüz karar vermedim.
+Cevaplarımı değerlendir
+Bu cevaplarla sana sadece meslek isimleri sıralamak yerine, hangi alana yönelmen gerektiğini, sıfırdan neleri öğrenmen gerektiğini ve iş bulabilecek seviyeye nasıl gelebileceğini açıklayabiliriz.

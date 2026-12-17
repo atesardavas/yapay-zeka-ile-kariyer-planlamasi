@@ -1,0 +1,89 @@
+CHATGPT PROMPT 1 İYİLEŞTİRİLMİŞ
+
+
+# **Yapay zekâ ve içerik üretimi alanında freelance kariyer seçenekleri**
+
+Mevcut becerilerini değerlendirdiğimde en mantıklı yaklaşım, yalnızca yazılım öğrenmeye veya yalnızca video editörlüğüne yönelmek yerine bu iki alanı birleştirmek.
+
+Şu anda Python'da temel seviyede olman, CapCut ve Canva kullanabilmen nedeniyle doğrudan ileri düzey yazılım gerektiren pozisyonlardan ziyade, **içerik üretimi, yapay zekâ araçlarının kullanımı ve dijital otomasyon** ağırlıklı işlere yönelmeni daha mantıklı buluyorum.
+
+Aşağıdaki uygunluk puanları, mevcut becerilerinle işe başlama kolaylığını ve uzun vadeli gelişme potansiyelini birlikte değerlendiriyor.
+
+## **1. Önerilen 8 freelance / uzaktan çalışma rolü**
+
+| Rol                                                      | Ne iş yapar (1 cümle)                                                                                         | Gereken temel beceriler                                                 | Bana uygunluk (1–5) ve nedeni                                                                          | Giriş seviyesine uygun mu?                      | Türkiye'den yapılabilir mi?                             | İş genelde nerede bulunur                  |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------- | ------------------------------------------ |
+| **1. Yapay zekâ destekli içerik üreticisi**              | ChatGPT ve görsel üretim araçlarıyla sosyal medya, blog ve dijital platformlar için içerik hazırlar.          | ChatGPT, Gemini, Canva, metin yazımı, görsel üretimi, içerik planlama.  | **5/5** – AI eğitimin ve Canva deneyimin doğrudan örtüşüyor.                                           | Evet.                                           | Evet.                                                   | Bionluk, Upwork, Fiverr, LinkedIn          |
+| **2. Kısa video editörü (Reels / Shorts)**               | YouTube Shorts, Instagram Reels ve TikTok için kısa videoları düzenler.                                       | CapCut, video kurgusu, altyazı, ses düzenleme, temel AI video araçları. | **5/5** – Hâlihazırda CapCut deneyimin var; portföy oluşturman daha kolay.                             | Evet.                                           | Evet.                                                   | Bionluk, Fiverr, Upwork, Indeed            |
+| **3. Sosyal medya içerik uzmanı**                        | Markaların sosyal medya hesapları için içerik takvimi, görsel ve video hazırlar.                              | Canva, CapCut, sosyal medya trendleri, içerik planlama, temel analiz.   | **5/5** – Video ve tasarım becerilerini aynı hizmette birleştirebilirsin.                              | Evet.                                           | Evet.                                                   | Bionluk, LinkedIn, Upwork, ajanslar        |
+| **4. AI destekli grafik ve reklam kreatifi tasarımcısı** | Yapay zekâ ile üretilen görselleri kullanarak reklam, kapak, thumbnail ve sosyal medya tasarımları oluşturur. | Canva, AI görsel araçları, kompozisyon, tipografi, görsel düzenleme.    | **4/5** – Canva deneyimin avantaj; görsel tasarım bilgisini geliştirmen gerekir.                       | Evet.                                           | Evet.                                                   | Bionluk, Fiverr, Upwork                    |
+| **5. AI destekli metin yazarı (Copywriter)**             | Yapay zekâdan destek alarak reklam metni, ürün açıklaması, video senaryosu ve blog yazıları hazırlar.         | ChatGPT, Türkçe yazım, araştırma, SEO, hedef kitle analizi.             | **4/5** – AI kullanımını geliştirebilirsin; ancak özgün ve kaliteli metin yazma becerisi kazanmalısın. | Evet.                                           | Evet.                                                   | Bionluk, Upwork, Fiverr, LinkedIn          |
+| **6. AI video içerik üreticisi**                         | Yapay zekâ ile video, seslendirme ve görsel sahneler oluşturarak bütünleşik içerikler üretir.                 | Runway, Kling, CapCut, ElevenLabs, senaryo ve kurgu.                    | **4/5** – Mevcut video deneyimin üzerine AI video üretimini ekleyebilirsin.                            | Evet, temel projelerde.                         | Evet.                                                   | Upwork, Fiverr, LinkedIn, ajanslar         |
+| **7. No-code AI otomasyon uzmanı**                       | Make veya n8n gibi araçlarla işletmelerin tekrarlanan dijital işlerini otomatikleştirir.                      | Make, n8n, API mantığı, ChatGPT, temel Python, iş akışı tasarımı.       | **4/5** – Yapay zekâ operatörlüğü ve Python eğitiminle uzun vadede iyi örtüşüyor.                      | Kısmen. Önce uygulamalı proje deneyimi gerekir. | Evet.                                                   | Upwork, Bionluk, Serbest İş, LinkedIn      |
+| **8. Yapay zekâ veri değerlendiricisi (AI Evaluator)**   | Yapay zekâ modellerinin ürettiği cevapları doğruluk, kalite ve yönergelere uygunluk açısından değerlendirir.  | Analitik düşünme, dikkat, Türkçe dil bilgisi, araştırma, İngilizce.     | **4/5** – AI eğitiminle ilgili; teknik yazılım bilgisi çoğu görevde zorunlu değildir.                  | Evet, uygun projelerde.                         | Evet, ancak proje ve ülke kabul koşulları doğrulanmalı. | TELUS Digital, Outlier, OneForma, LinkedIn |
+
+## **2. Bu rollerin gerçek iş piyasasındaki karşılığı**
+
+Bu öneriler yalnızca teorik meslek isimlerinden oluşmuyor. Türkiye'deki iş ve freelance platformlarında bu hizmetlerin karşılıkları bulunuyor:
+
+- **Bionluk:** Video editörlüğü, yapay zekâ, otomasyon ve tasarım kategorileri mevcut.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://bionluk.com\&sz=32)
+
+  Bionluk
+
+- **Serbest İş:** Yapay zekâ içerik üretimi, sosyal medya tasarımı, video kurgu ve otomasyon hizmetleri listeleniyor.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://www.serbestis.com\&sz=32)
+
+  Serbest İş+1
+
+- **Upwork ve Indeed:** AI destekli video üretimi, kısa video düzenleme ve içerik üretimi gibi uzaktan veya sözleşmeli işler bulunabiliyor.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://tr.indeed.com\&sz=32)
+
+  Indeed+2
+
+- **LinkedIn:** Türkiye'de AI ve otomasyon becerilerini YouTube içerik üretimiyle birleştiren freelance/uzaktan iş ilanlarına da rastlanıyor.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://tr.linkedin.com\&sz=32)
+
+  LinkedIn İş İlanları
+
+
+
+Önemli bir ayrıntı: Platformda bir iş kategorisinin bulunması, sürekli iş veya kolay müşteri bulunacağı anlamına gelmez. Özellikle AI Evaluator ve otomasyon işlerinde ilanların dil, teknik yeterlilik ve ülke şartları değişebilir.
+
+## **3. Sana en uygun 2 rol**
+
+**1. Yapay zekâ destekli içerik üreticisi**
+
+İlk tercih
+
+# **5/5**
+
+Bu rolü ilk sıraya koyuyorum çünkü bölümünle doğrudan bağlantılı ve ChatGPT, Canva gibi araçları kullanarak başlangıç projeleri oluşturabilirsin. Zamanla görsel üretimi, video üretimi ve içerik otomasyonunu da hizmetlerine ekleyebilirsin. Böylece tek bir beceriye bağlı kalmadan gelişebilirsin.
+
+**2. Kısa video editörü (Reels / Shorts)**
+
+İkinci tercih
+
+# **5/5**
+
+Bu rol, mevcut CapCut ve Canva deneyimin sayesinde diğer seçeneklere göre daha hızlı başlayabileceğin alan. Özellikle içerik üreticileri, YouTube kanalları ve küçük işletmeler için video düzenleme hizmeti sunabilirsin. Yapay zekâ ile altyazı, seslendirme ve içerik hazırlama süreçlerini birleştirerek hizmetini geliştirebilirsin.
+
+## **4. Genel değerlendirmem**
+
+Bence en mantıklı kariyer yönün şu:
+
+**AI destekli dijital içerik üretimi + video düzenleme + ilerleyen dönemde otomasyon.**
+
+Bunun üç avantajı var:
+
+1. Şu an bildiğin araçlarla başlangıç yapabilirsin.
+2. Portföyünü gerçek müşterin olmasa bile kendi projelerinle oluşturabilirsin.
+3. Python ve yapay zekâ bilgin geliştikçe daha teknik ve uzmanlık gerektiren işlere geçebilirsin.
+
+Özellikle Make veya n8n öğrenmeni uzun vadeli hedef olarak öneriyorum. Çünkü yalnızca içerik hazırlayan biri olmak yerine içerik üretim süreçlerini de otomatikleştirebilen biri olabilirsin.
+
+**İncelediğim kaynaklar:** [Bionluk](https://bionluk.com/freelancer-bul?utm_source=chatgpt.com), [Serbest İş](https://www.serbestis.com/?utm_source=chatgpt.com), [Indeed freelance sosyal medya ilanları](https://tr.indeed.com/q-sosyal-medya%2C-freelance-is-ilanlari.html?vjk=440e445374ba9ff0\&utm_source=chatgpt.com).

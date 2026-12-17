@@ -1,0 +1,198 @@
+Sen freelance yapay zekâ ve dijital içerik işlerinde deneyimli bir mentorsun.
+
+Hakkımda: Yapay zekâ operatörlüğü 1. sınıf öğrencisiyim. Mevcut becerilerim: temel Python, CapCut ile video editörlüğü, Canva ile tasarım, YouTube/Instagram içerik deneyimi. Hedef rolüm: [Freelance Çalışan].
+
+Görev: Hedef rolüm için gereken becerilerle mevcut becerilerimi karşılaştır.
+
+Becerileri 3 grupta ele al:
+1. Teknik beceriler
+2. Freelance iş becerileri (fiyatlandırma, müşteri iletişimi, teklif yazma, zaman yönetimi)
+3. Kişisel beceriler
+
+Çıktı tablosu:
+Beceri | Gereken seviye | Tahmini mevcut seviyem | Eksik | Öncelik (Yüksek/Orta/Düşük)
+Tablonun altında en kritik 3 eksiği ve bunları neden önce kapatmam gerektiğini açıkla. Bilmediğin konularda bana soru sorabilirsin.
+
+
+# **Freelance çalışan beceri analizi**
+
+Hedefin olan freelance çalışma modelini, yapay zekâ destekli dijital içerik üretimi üzerinden değerlendireceğim.
+
+Burada önemli bir ayrım var: Freelance çalışmak için her konuda uzman olman gerekmiyor. Ancak müşterinin para ödeyeceği bir hizmeti, belirli bir kalite standardında ve zamanında sunabilmen gerekiyor.
+
+Mevcut bilgilerine göre başlangıç seviyesinde bir profilin var. Bazı alanlarda temel deneyimin bulunuyor ancak bunları henüz profesyonel bir hizmete dönüştürdüğünü bilmiyorum.
+
+Seviye değerlendirmesi:
+
+- **Başlangıç:** Temel bilgi var, uygulama sınırlı.
+- **Gelişen:** Uygulama yapabiliyor, ancak profesyonel seviyede değil.
+- **Orta:** Bağımsız ve tutarlı iş çıkarabiliyor.
+- **İleri:** Profesyonel kalitede iş çıkarabiliyor ve karmaşık problemleri çözebiliyor.
+
+## **1. Teknik beceriler**
+
+| Beceri                         | Gereken seviye | Tahmini mevcut seviyen | Eksik                                         | Öncelik |
+| ------------------------------ | -------------- | ---------------------- | --------------------------------------------- | ------- |
+| Python programlama             | Orta           | Başlangıç              | Otomasyon ve uygulama geliştirme              | Orta    |
+| Yapay zekâ araçlarını kullanma | Orta-İleri     | Başlangıç              | Araçları iş akışına dönüştürme                | Yüksek  |
+| Prompt Engineering             | Orta-İleri     | Başlangıç              | Etkili komut oluşturma ve çıktı kontrolü      | Yüksek  |
+| CapCut video düzenleme         | Orta-İleri     | Gelişen                | Profesyonel kurgu, ses ve renk düzenleme      | Yüksek  |
+| Canva tasarım                  | Orta           | Gelişen                | Marka kimliği ve profesyonel tasarım ilkeleri | Orta    |
+| Sosyal medya içerik üretimi    | Orta           | Gelişen                | İçerik stratejisi ve hedef kitle analizi      | Yüksek  |
+| Metin ve içerik yazarlığı      | Orta           | Başlangıç              | Reklam metni, senaryo ve içerik dili          | Orta    |
+| Görsel üretim araçları         | Orta           | Bilinmiyor             | AI görsel üretimi ve düzenleme                | Orta    |
+| Temel SEO ve analiz            | Orta           | Bilinmiyor             | Anahtar kelime, erişim ve performans analizi  | Orta    |
+| AI otomasyon araçları          | Orta           | Başlangıç              | Tekrarlanan işleri otomatikleştirme           | Orta    |
+
+## **2. Freelance iş becerileri**
+
+Bunlar freelance çalışırken teknik beceriler kadar önemlidir. Çünkü iyi içerik üretmek tek başına müşteri bulmanı ve para kazanmanı sağlamaz.
+
+| Beceri                        | Gereken seviye | Tahmini mevcut seviyen | Eksik                                               | Öncelik |
+| ----------------------------- | -------------- | ---------------------- | --------------------------------------------------- | ------- |
+| Fiyatlandırma                 | Orta           | Bilinmiyor             | İş başına ve paket bazlı fiyat belirleme            | Yüksek  |
+| Müşteri iletişimi             | İleri          | Bilinmiyor             | İhtiyaç anlama ve profesyonel iletişim              | Yüksek  |
+| Teklif yazma                  | Orta           | Bilinmiyor             | Müşteriye özel hizmet teklifi hazırlama             | Yüksek  |
+| Portföy oluşturma             | Orta           | Bilinmiyor             | Örnek çalışmalar ve proje sunumu                    | Yüksek  |
+| Müşteri bulma                 | Orta-İleri     | Bilinmiyor             | Platform kullanımı ve müşteri kazanımı              | Yüksek  |
+| Zaman yönetimi                | Orta-İleri     | Bilinmiyor             | Teslim tarihleri ve iş planlaması                   | Yüksek  |
+| Revizyon yönetimi             | Orta           | Bilinmiyor             | Müşteri geri bildirimlerini yönetme                 | Orta    |
+| İş kapsamı belirleme          | Orta           | Bilinmiyor             | Yapılacak işi ve revizyon sınırlarını belirleme     | Yüksek  |
+| Müşteri ilişkilerini sürdürme | Orta           | Bilinmiyor             | Tek seferlik müşteriyi sürekli müşteriye dönüştürme | Orta    |
+
+## **3. Kişisel beceriler**
+
+| Beceri                 | Gereken seviye | Tahmini mevcut seviyen | Eksik                                     | Öncelik |
+| ---------------------- | -------------- | ---------------------- | ----------------------------------------- | ------- |
+| Problem çözme          | İleri          | Bilinmiyor             | Müşteri sorunlarına çözüm üretme          | Yüksek  |
+| Araştırma becerisi     | Orta-İleri     | Gelişen                | Doğru bilgiye hızlı ulaşma ve doğrulama   | Orta    |
+| Öğrenmeye açıklık      | İleri          | Gelişen                | Sürekli yeni araç ve yöntem öğrenme       | Yüksek  |
+| Disiplin ve öz yönetim | İleri          | Bilinmiyor             | Kendi çalışma düzenini sürdürebilme       | Yüksek  |
+| Yaratıcılık            | Orta-İleri     | Gelişen                | Farklı ve özgün fikirler geliştirme       | Orta    |
+| Sabır ve dayanıklılık  | İleri          | Bilinmiyor             | Reddedilme ve müşteri kaybıyla başa çıkma | Orta    |
+| İletişim ve ikna       | Orta-İleri     | Bilinmiyor             | Hizmetinin değerini anlatabilme           | Yüksek  |
+
+*Not: Bilinmiyor yazdığım alanlar, bu becerilere sahip olmadığın anlamına gelmiyor. Henüz bunları değerlendirecek yeterli bilgim yok.*
+
+## **En kritik 3 eksiğin**
+
+Bana göre şu üç alanı önceliklendirmen gerekiyor.
+
+### **1. Portföy oluşturma ve hizmet belirleme**
+
+Çok yüksek öncelik
+
+Şu anda CapCut, Canva ve temel Python bilgin var. Ancak bunları müşteriye sunabileceğin somut hizmetlere dönüştürmen gerekiyor.
+
+Örneğin:
+
+- YouTube Shorts ve Instagram Reels montajı.
+- Yapay zekâ destekli sosyal medya içerikleri.
+- Canva ile sosyal medya tasarımları.
+- AI destekli video ve görsel üretimi.
+
+Müşteri senden ne satın alacağını ve nasıl bir sonuç elde edeceğini görmeli.
+
+**Neden önce?** Çünkü portföyün olmadan müşteriye yeteneğini göstermen zorlaşır.
+
+### **2. Müşteri bulma ve profesyonel iletişim**
+
+Çok yüksek öncelik
+
+Freelance çalışmanın en zor taraflarından biri müşteri kazanmaktır.
+
+Şunları öğrenmen gerekiyor:
+
+- Bionluk, Fiverr ve Upwork gibi platformları kullanmak.
+- Müşteriye nasıl teklif gönderileceğini bilmek.
+- Müşterinin ihtiyacını doğru anlamak.
+- İşin kapsamını ve teslim tarihini netleştirmek.
+- Olumsuz geri bildirimleri yönetmek.
+
+**Neden önce?** Çünkü teknik olarak iyi olsan bile müşteriye ulaşamıyorsan gelir elde edemezsin.
+
+### **3. Fiyatlandırma ve iş yönetimi**
+
+Yüksek öncelik
+
+Yeni başlayan freelancerların sık yaptığı hatalardan biri, yaptıkları işin karşılığını doğru belirleyememektir.
+
+Öğrenmen gerekenler:
+
+- Saatlik ve proje bazlı fiyatlandırma.
+- Paket hizmet oluşturma.
+- Revizyon sınırları belirleme.
+- Teslim tarihlerini planlama.
+- Ödeme ve iş teslim süreçlerini yönetme.
+
+**Neden önce?** Çünkü yanlış fiyatlandırma zaman kaybetmene, gereğinden fazla çalışmana ve kazancının düşmesine neden olabilir.
+
+## **Genel değerlendirmem**
+
+Şu anki becerilerinle freelance dünyasına giriş yapabilirsin. Özellikle video düzenleme, sosyal medya tasarımı ve AI destekli içerik üretimi başlangıç için mantıklı hizmet alanları.
+
+Ancak başlangıçta aynı anda Python geliştiricisi, grafik tasarımcı, video editörü ve AI uzmanı olmaya çalışmanı önermiyorum.
+
+Öncelikle bir hizmet alanında profesyonel seviyeye yaklaşman, ardından diğer becerilerini bu hizmeti güçlendirmek için kullanman daha mantıklı.
+
+## **Değerlendirmeyi kesinleştirmek için 6 sorum var**
+
+Şu anki tahminlerimi gerçek seviyene yaklaştırmak için aşağıdaki soruları cevaplamanı istiyorum.
+
+**Beceri seviyesi belirleme**
+
+0/6 cevaplandı
+
+**1. CapCut ile hangi seviyede video hazırlayabiliyorsun?**
+
+Basit kesme, birleştirme ve yazı ekleme
+
+Altyazı, efekt, geçiş, ses ve ritimli kurgu
+
+Profesyonel Reels/Shorts ve YouTube videoları hazırlayabiliyorum
+
+**2. Canva ile tasarım seviyen nedir?**
+
+Hazır şablonları düzenliyorum
+
+Sıfırdan özgün tasarımlar hazırlıyorum
+
+Marka kimliği, profesyonel tasarım ve içerik setleri hazırlayabiliyorum
+
+**3. Yapay zekâ araçlarını ne kadar kullanıyorsun?**
+
+ChatGPT gibi temel araçları kullanıyorum
+
+ChatGPT, görsel ve video AI araçlarını kullanıyorum
+
+Birden fazla AI aracını birleştirerek iş akışları oluşturabiliyorum
+
+**4. Python seviyen nedir?**
+
+Değişkenler, if-else ve for döngüsü
+
+Fonksiyonlar, listeler ve temel projeler
+
+Dosya işlemleri, kütüphaneler ve otomasyon
+
+**5. Daha önce ücretli bir freelance iş yaptın mı?**
+
+Hayır, hiç yapmadım
+
+Evet, birkaç küçük iş yaptım
+
+Evet, düzenli müşteriyle çalıştım
+
+**6. İngilizce seviyen nedir?**
+
+Başlangıç (A1-A2)
+
+Orta (B1-B2)
+
+İleri (C1-C2)
+
+**Eklemek istediğin bir bilgi (isteğe bağlı)**
+
+Cevaplarımı gönder
+
+Cevaplarına göre mevcut seviyeni yeniden değerlendirebilir, hangi becerileri hangi sırayla öğrenmen gerektiğini ve freelance çalışmaya başlayabilmen için hangi alanlara odaklanman gerektiğini belirleyebiliriz.

@@ -1,0 +1,201 @@
+Bana 1 yıllık kariyer planı hazırla.
+
+
+# **1 Yıllık Kariyer Planı**
+
+**Hedef: Yapay Zekâ Alanında Uzmanlaşmak ve İş Hayatına Hazırlanmak**
+
+12 aylık gelişim planı
+
+Aralık 2026 – Aralık 2027
+
+# **Yapay Zekâ Operatörlüğü → AI Uzmanı**
+
+Bu planın temel amacı, bir yıl içerisinde yapay zekâ araçlarını profesyonel düzeyde kullanabilen, temel yazılım bilgisine sahip, projeler geliştirebilen ve iş başvurusu yapabilecek bir portföy oluşturmuş bir seviyeye ulaşmaktır.
+
+## **1. Kariyer hedefim**
+
+Yapay Zekâ Operatörlüğü 1. sınıf öğrencisi olarak kariyerimi yapay zekâ teknolojileri üzerine kurmayı hedefliyorum.
+
+Özellikle şu alanlarda gelişmek istiyorum:
+
+- Üretken yapay zekâ araçlarının profesyonel kullanımı.
+- Prompt Engineering (Komut Mühendisliği).
+- Python programlama dili.
+- Yapay zekâ destekli uygulama geliştirme.
+- İş süreçlerinin yapay zekâ ile otomatikleştirilmesi.
+- Uzaktan çalışma ve freelance iş fırsatları.
+
+**Uzun vadeli kariyer hedefim:** Yapay zekâ otomasyonu ve uygulama geliştirme alanında çalışabilen, kendi projelerini üretebilen ve uzaktan çalışma imkânı elde edebilen bir uzman olmak.
+
+## **2. Aylık gelişim takvimi**
+
+1. **1. Ay – Aralık 2026 | Kendini tanıma ve hedef belirleme**
+   - Mevcut bilgi ve becerilerimi değerlendirmek.
+   - Yapay zekâ sektöründeki meslekleri araştırmak.
+   - ChatGPT ve Gemini gibi araçları etkili kullanmayı öğrenmek.
+   - Kişisel kariyer hedeflerimi belirlemek.
+
+   Beklenen çıktı: Kişisel kariyer hedefleri
+2. **2. Ay – Ocak 2027 | Prompt Engineering**
+   - Etkili prompt yazmayı öğrenmek.
+   - Yapay zekâdan doğru ve verimli sonuç almayı geliştirmek.
+   - Farklı yapay zekâ modellerinin sonuçlarını karşılaştırmak.
+   - Günlük hayattaki problemleri yapay zekâ ile çözmek.
+
+   Beklenen çıktı: Prompt örnekleri ve uygulamalar
+3. **3. Ay – Şubat 2027 | Python temelleri**
+   - Python kurulumu ve geliştirme ortamını öğrenmek.
+   - Değişkenler, veri tipleri ve operatörler.
+   - If-else koşulları ve for-while döngüleri.
+   - Fonksiyonlar ve temel algoritmalar.
+
+   Beklenen çıktı: Küçük Python uygulamaları
+4. **4. Ay – Mart 2027 | Python uygulamaları**
+   - Listeler, sözlükler ve dosya işlemleri.
+   - Hata ayıklama ve kod okuma.
+   - Yapay zekâ yardımıyla kod geliştirme.
+   - Küçük otomasyon projeleri oluşturma.
+
+   Beklenen çıktı: İlk bağımsız yazılım projesi
+5. **5. Ay – Nisan 2027 | Yapay zekâ teknolojileri**
+   - Üretken yapay zekânın çalışma mantığını öğrenmek.
+   - Büyük dil modellerini (LLM) tanımak.
+   - API kavramını öğrenmek.
+   - Yapay zekâ servislerini uygulamalarda kullanmayı denemek.
+
+   Beklenen çıktı: Yapay zekâ API kullanan basit uygulama
+6. **6. Ay – Mayıs 2027 | Otomasyon sistemleri**
+   - İş süreçlerinde otomasyon mantığını öğrenmek.
+   - n8n gibi otomasyon araçlarını tanımak.
+   - Yapay zekâ ile tekrarlayan işleri otomatikleştirmek.
+   - Birden fazla aracı birbirine bağlamak.
+
+   Beklenen çıktı: Çalışan otomasyon projesi
+7. **7. Ay – Haziran 2027 | Veri analizi**
+   - Veri kavramını ve veri türlerini öğrenmek.
+   - Excel ve temel SQL bilgisi edinmek.
+   - Python ile veri işlemek.
+   - Yapay zekâ destekli veri analizi yapmak.
+
+   Beklenen çıktı: Küçük veri analizi çalışması
+8. **8. Ay – Temmuz 2027 | Proje geliştirme**
+   - Gerçek bir problemi belirlemek.
+   - Yapay zekâ destekli bir uygulama geliştirmek.
+   - Kullanıcı arayüzü ve kullanıcı deneyimine odaklanmak.
+   - Projenin testlerini ve hata kontrollerini yapmak.
+
+   Beklenen çıktı: İlk kapsamlı portföy projesi
+9. **9. Ay – Ağustos 2027 | GitHub ve portföy**
+   - Git ve GitHub kullanmayı öğrenmek.
+   - Projeleri GitHub üzerinde yayınlamak.
+   - README dosyaları ve proje açıklamaları hazırlamak.
+   - Projelerin ekran görüntülerini ve kullanım örneklerini eklemek.
+
+   Beklenen çıktı: GitHub portföyü
+10. **10. Ay – Eylül 2027 | Profesyonel gelişim**
+    - İngilizce teknik terimleri geliştirmek.
+    - LinkedIn profili oluşturmak ve düzenlemek.
+    - İş ilanlarını incelemek.
+    - Özgeçmiş hazırlamak ve teknik mülakatlara çalışmak.
+
+    Beklenen çıktı: CV ve LinkedIn profili
+11. **11. Ay – Ekim 2027 | Gerçek iş deneyimi**
+    - Staj ve junior pozisyonları araştırmak.
+    - Freelance iş fırsatlarını incelemek.
+    - Küçük çaplı gerçek müşteri problemlerine çözümler üretmek.
+    - Projeler üzerinden deneyim kazanmak.
+
+    Beklenen çıktı: İş başvuruları ve gerçek proje deneyimi
+12. **12. Ay – Kasım 2027 | Değerlendirme ve kariyer başlangıcı**
+    - Bir yıllık gelişimi değerlendirmek.
+    - Eksik olduğum alanları belirlemek.
+    - Portföyümü son hâline getirmek.
+    - Junior pozisyonlara ve freelance projelere başvurmak.
+    - İkinci yıl için uzmanlaşma alanımı seçmek.
+
+    Beklenen çıktı: İş hayatına hazır başlangıç portföyü
+
+## **3. Haftalık çalışma programı**
+
+Planın uygulanabilir olması için haftada yaklaşık 10 saatlik bir çalışma düzeni hedefliyorum.
+
+| Gün       | Çalışma                   | Süre     |
+| --------- | ------------------------- | -------- |
+| Pazartesi | Yeni konu öğrenme         | 1,5 saat |
+| Salı      | Uygulama ve pratik        | 1,5 saat |
+| Çarşamba  | Python / teknik çalışma   | 1,5 saat |
+| Perşembe  | Yapay zekâ araçları       | 1,5 saat |
+| Cuma      | Proje geliştirme          | 1,5 saat |
+| Cumartesi | Tekrar ve araştırma       | 2 saat   |
+| Pazar     | Dinlenme ve değerlendirme | —        |
+
+## **4. Kullanılacak araçlar ve teknolojiler**
+
+[File:ChatGPT-Logo.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/iIwQvt6lHcQFgj7BguLsxseHBBrUFkMcXG5YNkmFFW4lfJVJx4j903Vj6U7eh4G1RxYAM5rcotiwXgmy1bpDjVeUGauxGKEaWacWqJ6UawIltioycNX9Ru1jiDHQJ6b718nA6kh8GV93DvtXMfEhj4O5IYd7IWQ4fxKOZEoQ6CY?purpose=inline)
+
+**ChatGPT**
+
+Araştırma, öğrenme, kod geliştirme ve problem çözme.
+
+[Gemini – Google’s AI Assistant for Smart Conversations & Productivity – Daidu.ai](https://images.openai.com/static-rsc-4/ptJvxAnbpHSz9oKwhiZCWU9MTvmPl997rGrZd4wqTgvg18xJPt8X3ASwCANnmkTN4cvnMJqTW5csYg-Wx_SyU_pL6waVf_YLfxdwlsLklzd2H22udrktQ6oVGaeLOvjKRl8y4lJCZGtYV2I-4GwcwBjAGawfKX-wZYbv6TzRORU?purpose=inline)
+
+**Google Gemini**
+
+Alternatif yapay zekâ modeli kullanımı ve sonuç karşılaştırmaları.
+
+[GitHub - thevkrant/Login-form-using-python-tkinter](https://images.openai.com/static-rsc-4/urfnHK6zfHhc4B3R1e0oqA7y8Vz4MVLbH4OkbEzp4ebiLf4GTPEzcrMq0g_u9dOKD9WtiCsX1xicbi1zCOCmsU7j0U2CpN8O76md71nd7cu1RcWbDdn6SDRiXMKinT5IfvrkoqB5kmNDq66qlVhyACf4H_8owV3q1znxDE3C7JE?purpose=inline)
+
+**Python**
+
+Programlama, otomasyon ve veri işleme.
+
+[Icon Github at Vectorified.com | Collection of Icon Github free for personal use](https://images.openai.com/static-rsc-4/_0piA3L54DGDQNto-slbpZTbWHRToSjKRUNDlHYLS7t7XMpTIIkB16imuMU6TEHHj3G4VNGUb4WHmykQ9fYtyv9HYrPcsHW7blgzchQ0piX92Y86GPsrnk5LC4kftDH2t_zDKYPipvY5Ww5qoDv4gpLebUcx6CkHFmfPCx57sxc?purpose=inline)
+
+**GitHub**
+
+Projeleri saklama, paylaşma ve portföy oluşturma.
+
+[Analyse Automatisée de Captures d'Écran avec IA  – automise.fr](https://images.openai.com/static-rsc-4/6VpyQZU5DUkLGzUEuQD7RaW3XNE6c-XyGEV86xlEcoX2f4c5lkWYHM-Hm88Pq7kACAIw6V14_xSMRiDMSWiHOWH7pu1kdeH499DrO0yF_VaW05VN2wYpWn0OeqNJp2x8Rvhaa5ZpmmAdF8vzvifVfX2hnuqJvIoOaTv8y_n19jQ?purpose=inline)
+
+**n8n**
+
+Yapay zekâ destekli iş akışları ve otomasyon.
+
+[Nate Herk | AI Automation - Data Science YouTube Channel | Developer Educators](https://images.openai.com/static-rsc-4/PFTeA9krpbCGXvLEk9tWAQkNXkLh4m4u3Xz_rvLKMLJKX9teJ9qCrJGysqhSBrOySDH5Pp5rn9qOfS97LuwDHm0ok2iQpOl1WriIm4TUMjD_XIW3kWQgNeGbEaeiA3_iKBF7iyBwedm_PAAh4lIQtnUSg5NDnuUQQppliYcobJA?purpose=inline)
+
+**Visual Studio Code**
+
+Kod yazma ve yazılım geliştirme ortamı.
+
+## **5. Bir yılın sonunda ulaşılması hedeflenen sonuçlar**
+
+| Alan        | Hedef                                       |
+| ----------- | ------------------------------------------- |
+| Yapay zekâ  | En az 2 farklı AI modelini etkili kullanmak |
+| Programlama | Temel ve orta seviye Python bilgisi         |
+| Otomasyon   | En az 2 çalışan otomasyon                   |
+| Projeler    | 3 tamamlanmış portföy projesi               |
+| GitHub      | Düzenli ve açıklamalı proje hesabı          |
+| İş hayatı   | CV ve LinkedIn profili                      |
+| Deneyim     | Staj veya freelance iş başvuruları          |
+
+## **6. Başarı değerlendirmesi**
+
+Bir yılın sonunda başarımı yalnızca öğrendiğim konularla değil, ortaya çıkardığım somut çalışmalarla değerlendireceğim.
+
+- Öğrendiğim konuları uygulamaya dönüştürebiliyor muyum?
+- Yapay zekâ araçlarını doğru ve bilinçli kullanabiliyor muyum?
+- Kendi başıma küçük projeler geliştirebiliyor muyum?
+- Karşılaştığım teknik sorunları çözebiliyor muyum?
+- İş başvurusu yapabilecek bir portföye sahip miyim?
+
+## **7. Bir yıllık planın genel sonucu**
+
+Bu bir yıllık kariyer planı ile öncelikle yapay zekâ alanında sağlam bir temel oluşturmayı, ardından programlama, otomasyon ve uygulama geliştirme becerilerimi ilerletmeyi hedefliyorum.
+
+İlk amacım yalnızca yapay zekâ araçlarını kullanabilen biri olmak değil, bu araçları kullanarak gerçek problemlere çözüm üretebilmektir. Bir yılın sonunda edindiğim bilgi ve deneyimleri projelerimle gösterebilmeyi, staj ve başlangıç seviyesi iş fırsatlarına başvurabilecek duruma gelmeyi amaçlıyorum.
+
+**Önemli gerçekçilik notu:** Bu planın sonunda doğrudan yapay zekâ uzmanı olmak veya kesin olarak iş bulmak gerçekçi bir garanti değildir. Ancak düzenli çalışmayla temel teknik beceriler, çalışan projeler ve başlangıç seviyesi iş başvurusu için gerekli portföy oluşturulabilir. Özellikle Python ve otomasyon tarafını sadece video izleyerek değil, uygulama geliştirerek öğrenmek gerekir.
+
+Bu plan, Yapay Zekâ Operatörlüğü eğitiminle ve daha önce geliştirmeyi düşündüğün Motolens projesiyle de ilişkilendirilebilir.&#x20;
